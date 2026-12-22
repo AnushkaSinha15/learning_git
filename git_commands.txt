@@ -20,3 +20,7 @@ so into the local machine
 git log
 git diff
 git .ls
+git reset --hard <id_of_the_commit>   = it basically commit to that version of the commit 
+git reset --hard = Move my branch and working directory to a particular commit
+git reflog   = helps to see all the timeline of the commits , u can see when reset happens and it gets back
+git reflog   = Where has my HEAD been?
