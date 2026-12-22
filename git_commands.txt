@@ -24,3 +24,7 @@ git reset --hard <id_of_the_commit>   = it basically commit to that version of t
 git reset --hard = Move my branch and working directory to a particular commit
 git reflog   = helps to see all the timeline of the commits , u can see when reset happens and it gets back
 git reflog   = Where has my HEAD been?
+
+git branch = tell which branch are u in (basically from the main)
+git branch dev = creating a new branch
+git switch dev = copy of main branch to dev branch 
