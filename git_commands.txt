@@ -5,4 +5,10 @@ git commit
 git add .
 git rm 
 git restore --staged filename
+git commit -m "second commit "
 git restore
+ls -la
+git remote add origin main
+git remote -v
+git push -u origin main
+git remote set-url origin https://@github.com/AnushkaSinha15/learning_git.git
