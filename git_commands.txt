@@ -16,3 +16,7 @@ git remote set-url origin https://@github.com/AnushkaSinha15/learning_git.git
 
 taken this commands from pull request from github
 so into the local machine
+
+git log
+git diff
+git .ls
