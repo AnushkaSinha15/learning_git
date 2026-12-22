@@ -33,10 +33,18 @@ git switch dev = copy of main branch to dev branch
 
 git merge dev = merging the dev commit onto the main branch , so on main branch u can see dev commit also 
 
-COMMANDS	                What it does
-git fetch	            Downloads remote information without integrating it
-git pull	            Fetch + merge
-git pull --rebase	    Fetch + rebase
-git push	            Uploads local commits
-git merge	            Combines branch histories
-git rebase	            Replays commits on a new base
+COMMANDS	                                What it does
+git fetch	                            Downloads remote information without integrating it
+git pull --rebase	                    Fetch + rebase
+git pull	                            Fetch + merge
+git push	                            Uploads local commits
+git merge	                            Combines branch histories
+git rebase	                            Replays commits on a new base
+git branch	                            See local branches
+git status	                            Check current state
+git switch	                            Switch branches
+git fetch	                            Download remote updates
+git switch -c name	                    Create and switch branch
+git log --oneline --graph --all	        Inspect commit history
+git diff	                            Inspect changes
+git reflog	                            Recover previous HEAD positions
