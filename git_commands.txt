@@ -48,3 +48,6 @@ git switch -c name	                    Create and switch branch
 git log --oneline --graph --all	        Inspect commit history
 git diff	                            Inspect changes
 git reflog	                            Recover previous HEAD positions
+
+
+HEAD is the latest commit on ur repo
