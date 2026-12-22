@@ -14,5 +14,5 @@ git push -u origin main
 git remote set-url origin https://@github.com/AnushkaSinha15/learning_git.git
 
 
-letsss gooooooo , heyyyyyyyyyyyy
-anushkaaa
+taken this commands from pull request from github
+so into the local machine
