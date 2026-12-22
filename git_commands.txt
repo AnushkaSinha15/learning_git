@@ -28,3 +28,8 @@ git reflog   = Where has my HEAD been?
 git branch = tell which branch are u in (basically from the main)
 git branch dev = creating a new branch
 git switch dev = copy of main branch to dev branch 
+## now ur in dev ; so whatever u commit in this will only be in dev branch only
+## BUT IF U SWITCH DEV BRANCH BACK TO MAIN , then all the dev commit wont be showing into main branch , unless u merge it 
+
+git merge dev = merging the dev commit onto the main branch , so on main branch u can see dev commit also 
+
