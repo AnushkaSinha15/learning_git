@@ -28,3 +28,17 @@ do
 	echo "i am queesn"
 done
 
+
+welcomeNote() {
+    echo "----------------------"
+    echo "Welcome $1"
+    echo "----------------------"
+}
+
+read -p "Enter your name: " name
+
+
+welcomeNote "$name"
+#passing name as an argument 
+
+
